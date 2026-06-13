@@ -29,7 +29,7 @@
     <dependency>
       <groupId>com.samskivert</groupId>
       <artifactId>samskivert</artifactId>
-      <version>1.2</version>
+      <version>1.12-SNAPSHOT</version>
       <optional>true</optional>
     </dependency>
     <dependency>
